@@ -1,0 +1,127 @@
+/* IPL Analytics Platform - Custom CSS */
+
+/* Global styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Card styling for dashboard components */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-top: 4px solid #1e3799;
+}
+
+/* Header styling for corporate look */
+.title-container {
+    background: linear-gradient(135deg, #1e3799 0%, #0c2461 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #ddd;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Team colors */
+.team-color-MI { background-color: #004BA0; color: white; }
+.team-color-CSK { background-color: #F9CD05; color: black; }
+.team-color-RCB { background-color: #EC1C24; color: white; }
+.team-color-KKR { background-color: #3A225D; color: white; }
+.team-color-DC { background-color: #0078BC; color: white; }
+.team-color-PBKS { background-color: #ED1B24; color: white; }
+.team-color-RR { background-color: #FF1744; color: white; }
+.team-color-SRH { background-color: #FF822A; color: black; }
+.team-color-GT { background-color: #1C1C1C; color: white; }
+.team-color-LSG { background-color: #A5E0E5; color: black; }
+
+/* Section headers */
+.section-header {
+    font-weight: 600;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Metrics container */
+.metrics-container {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Data tables */
+.data-table {
+    font-size: 0.9rem;
+}
+
+.data-table th {
+    background-color: #f0f2f5;
+    font-weight: 600;
+}
+
+/* Form elements */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+}
+
+/* Button styling */
+.primary-button {
+    background-color: #1e3799;
+    color: white;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #0c2461;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Sidebar styling */
+.sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e9ecef;
+}
+
+/* Chart containers */
+.chart-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+}
